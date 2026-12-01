@@ -11,8 +11,3 @@ My research interests include large language models (LLMs), reinforcement learni
 If you are planning to recruit PhD students or are open to research collaboration, please feel free to contact me. I would be happy to discuss potential research opportunities and collaborations.
 
 
-## Research Update
-
-I have completed my research internship at Tsinghua University and submitted a paper to AAAI 2027. This experience has further strengthened my research interests in  multimodal learning.
-
-The paper and its source code will be released after the review process is completed.
