@@ -21,6 +21,22 @@ Sep 2022 – Jun 2025
 Bachelor in Software Engineering  
 Sep 2018 – Jun 2022
 
+## Publications & Achievements
+
+**Papers:**
+
+- *CER: Compositional Evidence-Guided Ranking for Referring Expression Comprehension* (AAAI 2027[Accepeted], co-first author)
+- *Hyperspectral imaging for intraoperative brain tumor identification through fusion of spectral, textural, and spectral index features* (JCR Q2[Accepeted], first author)
+
+**Patents:**
+
+- 2 first-author patents, 3 non-first-author patents
+
+**Software Copyrights:**
+
+- 1 first-author copyright
+- 1 second-author copyright
+
 ## Projects
 
 **CER: Compositional Evidence-Guided Ranking for Referring Expression Comprehension**
@@ -54,21 +70,7 @@ pipeline
 - Demonstrated effectiveness and stability across multiple models and datasets
 - Achieved 95% accuracy in few-shot learning scenarios (5-pixel training)
 
-## Publications & Achievements
 
-**Papers:**
-
-- *CER: Compositional Evidence-Guided Ranking for Referring Expression Comprehension* (Submitted to AAAI 2027, co-first author)
-- *Hyperspectral imaging for intraoperative brain tumor identification through fusion of spectral, textural, and spectral index features* (JCR Q2, first author)
-
-**Patents:**
-
-- 2 first-author patents, 3 non-first-author patents
-
-**Software Copyrights:**
-
-- 1 first-author copyright
-- 1 second-author copyright
 
 ## Other
 
