@@ -8,7 +8,7 @@ permalink: /about/
 ## Experience
 
 **Tsinghua University**, Research Intern  
-Apr 2026 – Jul 2026
+Apr 2026 – Aug 2026
 
 **VIVO**, Image Algorithm Engineer   
 Jul 2025 – Mar 2026
